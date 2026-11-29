@@ -6,9 +6,9 @@
   "runtime": "python",
   "runtimeVersion": "3.11",
   "platform": "linux/arm64",
-  "version": 6,
-  "image": "ghcr.io/metorial/sandbox-images/python-3.11@sha256:5d97d42e75abb0fc0cbbdcf058b50a87c46784401c8ea39637c23d3a516b3f8a",
-  "digest": "sha256:5d97d42e75abb0fc0cbbdcf058b50a87c46784401c8ea39637c23d3a516b3f8a",
+  "version": 7,
+  "image": "ghcr.io/metorial/sandbox-images/python-3.11@sha256:da98e1ddb4bd38f6da5c63ba3765c731c3c5829b5bb7ca3e83d1c559f30ece54",
+  "digest": "sha256:da98e1ddb4bd38f6da5c63ba3765c731c3c5829b5bb7ca3e83d1c559f30ece54",
   "smokeTest": [
     "python",
     "--version"

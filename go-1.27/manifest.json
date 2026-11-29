@@ -6,9 +6,9 @@
   "runtime": "go",
   "runtimeVersion": "1.27",
   "platform": "linux/arm64",
-  "version": 5,
-  "image": "ghcr.io/metorial/sandbox-images/go-1.27@sha256:ff65c405397dbd607f746941ecc18d1dbf312c423a238db10dd12c0217ffeb7f",
-  "digest": "sha256:ff65c405397dbd607f746941ecc18d1dbf312c423a238db10dd12c0217ffeb7f",
+  "version": 6,
+  "image": "ghcr.io/metorial/sandbox-images/go-1.27@sha256:a6d7529f41a4de04da4f2443abe6afe8941e0426effbdc9b1c0783430e3639bf",
+  "digest": "sha256:a6d7529f41a4de04da4f2443abe6afe8941e0426effbdc9b1c0783430e3639bf",
   "smokeTest": [
     "go",
     "version"
