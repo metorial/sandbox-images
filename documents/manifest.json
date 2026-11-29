@@ -6,9 +6,9 @@
   "runtime": "python",
   "runtimeVersion": "3.13",
   "platform": "linux/arm64",
-  "version": 6,
-  "image": "ghcr.io/metorial/sandbox-images/documents@sha256:14dea6cee8dbf0c3b928f5518e7aa28fc562a00afb36feeed2d27868def83a3c",
-  "digest": "sha256:14dea6cee8dbf0c3b928f5518e7aa28fc562a00afb36feeed2d27868def83a3c",
+  "version": 7,
+  "image": "ghcr.io/metorial/sandbox-images/documents@sha256:cb2c27199b20602aaa6f4fc65c1bae0dccf1ce75c64eb31001b4f629e26aebab",
+  "digest": "sha256:cb2c27199b20602aaa6f4fc65c1bae0dccf1ce75c64eb31001b4f629e26aebab",
   "smokeTest": [
     "python",
     "/opt/sandbox/smoke-test.py"
