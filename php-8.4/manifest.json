@@ -6,9 +6,9 @@
   "runtime": "php",
   "runtimeVersion": "8.4",
   "platform": "linux/arm64",
-  "version": 8,
-  "image": "ghcr.io/metorial/sandbox-images/php-8.4@sha256:01c638274c3d8eec7c5969982dd05b723a5f977906649408f816a87a1b87baa1",
-  "digest": "sha256:01c638274c3d8eec7c5969982dd05b723a5f977906649408f816a87a1b87baa1",
+  "version": 9,
+  "image": "ghcr.io/metorial/sandbox-images/php-8.4@sha256:6e9d57083d37468ff3ff0e5c66ce3ba1fd66272b88c3201c4b66082c512ef704",
+  "digest": "sha256:6e9d57083d37468ff3ff0e5c66ce3ba1fd66272b88c3201c4b66082c512ef704",
   "smokeTest": [
     "bash",
     "-ec",

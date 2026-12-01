@@ -6,9 +6,9 @@
   "runtime": "rust",
   "runtimeVersion": "1",
   "platform": "linux/arm64",
-  "version": 12,
-  "image": "ghcr.io/metorial/sandbox-images/rust-1@sha256:e648ad9386b0a81c1e1e588045f54f5e205756203d349a0d7f5085605f1b1938",
-  "digest": "sha256:e648ad9386b0a81c1e1e588045f54f5e205756203d349a0d7f5085605f1b1938",
+  "version": 13,
+  "image": "ghcr.io/metorial/sandbox-images/rust-1@sha256:55ea5053a68f91f551fa0cd2e45cab94fbdf610aed392b50f12d2e2f8a102034",
+  "digest": "sha256:55ea5053a68f91f551fa0cd2e45cab94fbdf610aed392b50f12d2e2f8a102034",
   "smokeTest": [
     "bash",
     "-ec",
