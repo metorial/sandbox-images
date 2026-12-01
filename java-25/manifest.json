@@ -6,9 +6,9 @@
   "runtime": "java",
   "runtimeVersion": "25",
   "platform": "linux/arm64",
-  "version": 7,
-  "image": "ghcr.io/metorial/sandbox-images/java-25@sha256:fc8c0de3ae7d2c6d74ef55a925f4caa31ec5e648b67864c09932cc44f5ddb391",
-  "digest": "sha256:fc8c0de3ae7d2c6d74ef55a925f4caa31ec5e648b67864c09932cc44f5ddb391",
+  "version": 8,
+  "image": "ghcr.io/metorial/sandbox-images/java-25@sha256:730b448940df8a0494731b42931c01e93878f1d2e1f610a4bd6d858eef83403a",
+  "digest": "sha256:730b448940df8a0494731b42931c01e93878f1d2e1f610a4bd6d858eef83403a",
   "smokeTest": [
     "bash",
     "-ec",
