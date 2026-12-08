@@ -6,9 +6,9 @@
   "runtime": "ruby",
   "runtimeVersion": "3.4",
   "platform": "linux/arm64",
-  "version": 8,
-  "image": "ghcr.io/metorial/sandbox-images/ruby-3.4@sha256:9732b22d8f97300a4b3e81d9f15f6902db197a9d25a13679b3c2e5195b4bd33a",
-  "digest": "sha256:9732b22d8f97300a4b3e81d9f15f6902db197a9d25a13679b3c2e5195b4bd33a",
+  "version": 9,
+  "image": "ghcr.io/metorial/sandbox-images/ruby-3.4@sha256:17d53598f817d73b74f5de5ab3a8cd1a200b6e45c190ebb99c928b643506d698",
+  "digest": "sha256:17d53598f817d73b74f5de5ab3a8cd1a200b6e45c190ebb99c928b643506d698",
   "smokeTest": [
     "bash",
     "-ec",

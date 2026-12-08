@@ -6,9 +6,9 @@
   "runtime": "bun",
   "runtimeVersion": "1.3",
   "platform": "linux/arm64",
-  "version": 8,
-  "image": "ghcr.io/metorial/sandbox-images/bun-1.3@sha256:dd1feeae9bbeb5b86e5e855039ceb0f0ace7960283b80a27516a936cf7261d20",
-  "digest": "sha256:dd1feeae9bbeb5b86e5e855039ceb0f0ace7960283b80a27516a936cf7261d20",
+  "version": 9,
+  "image": "ghcr.io/metorial/sandbox-images/bun-1.3@sha256:45fe8dee920e361363393e2133144e2549bec995ae70f06a6ec357cc90c58a76",
+  "digest": "sha256:45fe8dee920e361363393e2133144e2549bec995ae70f06a6ec357cc90c58a76",
   "smokeTest": [
     "bun",
     "--version"

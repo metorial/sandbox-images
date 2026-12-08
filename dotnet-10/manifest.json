@@ -6,9 +6,9 @@
   "runtime": "dotnet",
   "runtimeVersion": "10",
   "platform": "linux/arm64",
-  "version": 10,
-  "image": "ghcr.io/metorial/sandbox-images/dotnet-10@sha256:ebbf34a8b2819a4474e2dab91df1bb04d4a26ed0bd88704faca9b8997c3b9e55",
-  "digest": "sha256:ebbf34a8b2819a4474e2dab91df1bb04d4a26ed0bd88704faca9b8997c3b9e55",
+  "version": 11,
+  "image": "ghcr.io/metorial/sandbox-images/dotnet-10@sha256:d1cc440a78ce4f68eaad863bd55f0885dbcbe4f249f8dc063b4c767c61a0d800",
+  "digest": "sha256:d1cc440a78ce4f68eaad863bd55f0885dbcbe4f249f8dc063b4c767c61a0d800",
   "smokeTest": [
     "bash",
     "-ec",
