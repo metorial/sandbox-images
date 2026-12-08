@@ -6,9 +6,9 @@
   "runtime": "alpine",
   "runtimeVersion": "3.23",
   "platform": "linux/arm64",
-  "version": 14,
-  "image": "ghcr.io/metorial/sandbox-images/alpine-3.23@sha256:f37b6cbc6092e308186ded68d4217c759e40e51c8751561cbb8b8240436b4c9e",
-  "digest": "sha256:f37b6cbc6092e308186ded68d4217c759e40e51c8751561cbb8b8240436b4c9e",
+  "version": 15,
+  "image": "ghcr.io/metorial/sandbox-images/alpine-3.23@sha256:97fefe0a0036f1417641cc3f993c8546c317bb1fd2c4963618f0549beeb29e36",
+  "digest": "sha256:97fefe0a0036f1417641cc3f993c8546c317bb1fd2c4963618f0549beeb29e36",
   "smokeTest": [
     "bash",
     "-ec",

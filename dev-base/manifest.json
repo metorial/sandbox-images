@@ -6,9 +6,9 @@
   "runtime": "development",
   "runtimeVersion": "node24-python3.13-bun1.3",
   "platform": "linux/arm64",
-  "version": 14,
-  "image": "ghcr.io/metorial/sandbox-images/dev-base@sha256:5eb55fa458e900fd734e815af2fc336d6fd435c15c45a56bde6b7a3fb4b0b1d9",
-  "digest": "sha256:5eb55fa458e900fd734e815af2fc336d6fd435c15c45a56bde6b7a3fb4b0b1d9",
+  "version": 15,
+  "image": "ghcr.io/metorial/sandbox-images/dev-base@sha256:56272883fbed08dd9721906b58be28638165cab61c55475ba065eaa81bfa02b5",
+  "digest": "sha256:56272883fbed08dd9721906b58be28638165cab61c55475ba065eaa81bfa02b5",
   "smokeTest": [
     "bash",
     "-ec",
