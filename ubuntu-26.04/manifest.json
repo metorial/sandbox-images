@@ -6,9 +6,9 @@
   "runtime": "ubuntu",
   "runtimeVersion": "26.04",
   "platform": "linux/arm64",
-  "version": 10,
-  "image": "ghcr.io/metorial/sandbox-images/ubuntu-26.04@sha256:6720606c7da23f09d8ca7adf244711a4454788bae68e439698f69971b9e50d11",
-  "digest": "sha256:6720606c7da23f09d8ca7adf244711a4454788bae68e439698f69971b9e50d11",
+  "version": 11,
+  "image": "ghcr.io/metorial/sandbox-images/ubuntu-26.04@sha256:f6f21eb015c6220acab1ef92a06bb77aef42b74b6f23053249be669165bf654e",
+  "digest": "sha256:f6f21eb015c6220acab1ef92a06bb77aef42b74b6f23053249be669165bf654e",
   "smokeTest": [
     "bash",
     "--version"
