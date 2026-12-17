@@ -6,9 +6,9 @@
   "runtime": "deno",
   "runtimeVersion": "2.9.7",
   "platform": "linux/arm64",
-  "version": 10,
-  "image": "ghcr.io/metorial/sandbox-images/deno-2@sha256:2fdd453b867fd2d51eb11228a9adb4d6b418df67aac89e24cee2e34a2c758a97",
-  "digest": "sha256:2fdd453b867fd2d51eb11228a9adb4d6b418df67aac89e24cee2e34a2c758a97",
+  "version": 11,
+  "image": "ghcr.io/metorial/sandbox-images/deno-2@sha256:91b411c95dfe2fb1d8a190da2c35b73476e3d2cda23f76b4e5ac00631ff049ea",
+  "digest": "sha256:91b411c95dfe2fb1d8a190da2c35b73476e3d2cda23f76b4e5ac00631ff049ea",
   "smokeTest": [
     "deno",
     "eval",
