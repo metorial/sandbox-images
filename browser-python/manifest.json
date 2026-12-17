@@ -6,9 +6,9 @@
   "runtime": "python",
   "runtimeVersion": "3.13-playwright1.63.0",
   "platform": "linux/arm64",
-  "version": 16,
-  "image": "ghcr.io/metorial/sandbox-images/browser-python@sha256:ff7d5dbce0417f7ad4987037ce4eda2a76568418951aa8776b0f8a0fe6a52f61",
-  "digest": "sha256:ff7d5dbce0417f7ad4987037ce4eda2a76568418951aa8776b0f8a0fe6a52f61",
+  "version": 17,
+  "image": "ghcr.io/metorial/sandbox-images/browser-python@sha256:73e41614cbdcf49f26d1512f8949c28c4b48bd2a371ee338ed7f7da954e5dd61",
+  "digest": "sha256:73e41614cbdcf49f26d1512f8949c28c4b48bd2a371ee338ed7f7da954e5dd61",
   "smokeTest": [
     "python",
     "/opt/sandbox/smoke-test.py"
