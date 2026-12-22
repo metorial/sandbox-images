@@ -6,9 +6,9 @@
   "runtime": "node",
   "runtimeVersion": "26",
   "platform": "linux/arm64",
-  "version": 12,
-  "image": "ghcr.io/metorial/sandbox-images/node-26@sha256:291e37cdb1d4a664bc8f4c6d2201b40277c4636919445c86714dc0499e744034",
-  "digest": "sha256:291e37cdb1d4a664bc8f4c6d2201b40277c4636919445c86714dc0499e744034",
+  "version": 13,
+  "image": "ghcr.io/metorial/sandbox-images/node-26@sha256:46c89a361b804ef8ab1b8564d2c6bce2aef83e8834df17b799e60718264d8866",
+  "digest": "sha256:46c89a361b804ef8ab1b8564d2c6bce2aef83e8834df17b799e60718264d8866",
   "smokeTest": [
     "node",
     "--version"
