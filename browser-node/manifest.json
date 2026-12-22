@@ -6,9 +6,9 @@
   "runtime": "node",
   "runtimeVersion": "24-playwright1.64.0",
   "platform": "linux/arm64",
-  "version": 13,
-  "image": "ghcr.io/metorial/sandbox-images/browser-node@sha256:4c23c9872d9f5b7dec3b5be54fb73d9733b6ac64c7e540bd5a476e399c5c456b",
-  "digest": "sha256:4c23c9872d9f5b7dec3b5be54fb73d9733b6ac64c7e540bd5a476e399c5c456b",
+  "version": 14,
+  "image": "ghcr.io/metorial/sandbox-images/browser-node@sha256:b739b89d4b93070549fa94060c4ddd938e0790617fa455f087f4327009db4875",
+  "digest": "sha256:b739b89d4b93070549fa94060c4ddd938e0790617fa455f087f4327009db4875",
   "smokeTest": [
     "node",
     "/opt/sandbox/smoke-test.cjs"

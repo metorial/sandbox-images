@@ -6,9 +6,9 @@
   "runtime": "debian",
   "runtimeVersion": "13",
   "platform": "linux/arm64",
-  "version": 11,
-  "image": "ghcr.io/metorial/sandbox-images/debian-13@sha256:3431ef4643d2a58ed5131f4e6ff6c351eb1e0b530cb23421e543e516cfd4dabf",
-  "digest": "sha256:3431ef4643d2a58ed5131f4e6ff6c351eb1e0b530cb23421e543e516cfd4dabf",
+  "version": 12,
+  "image": "ghcr.io/metorial/sandbox-images/debian-13@sha256:4204e48bc3e789529b78e343b83364d5e802293cae0e493b23b4dda2c729a8b2",
+  "digest": "sha256:4204e48bc3e789529b78e343b83364d5e802293cae0e493b23b4dda2c729a8b2",
   "smokeTest": [
     "bash",
     "--version"
