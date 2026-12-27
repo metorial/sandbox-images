@@ -10,6 +10,7 @@
 | [bun-1.2](bun-1.2/) | bun | 1.2 | Bun 1.2 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [bun-1.3](bun-1.3/) | bun | 1.3 | Bun 1.3 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [bun-1.4](bun-1.4/) | bun | 1.4 | Bun 1.4 sandbox with Bash, Git, curl, certificates and native build tools. |
+| [bun-1.5](bun-1.5/) | bun | 1.5 | Bun 1.5 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [debian-12](debian-12/) | debian | 12 | Debian 12 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [debian-13](debian-13/) | debian | 13 | Debian 13 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [deno-2](deno-2/) | deno | 2.9.7 | Deno 2 with shared sandbox development tools. |
@@ -35,6 +36,7 @@
 | [python-data](python-data/) | python | 3.13 | Python Data Analysis with shared sandbox development tools. |
 | [ruby-3.4](ruby-3.4/) | ruby | 3.4 | Ruby 3.4 with shared sandbox development tools. |
 | [ruby-4.0](ruby-4.0/) | ruby | 4.0 | Ruby 4.0 with shared sandbox development tools. |
+| [ruby-4.1](ruby-4.1/) | ruby | 4.1 | Ruby 4.1 with shared sandbox development tools. |
 | [rust-1](rust-1/) | rust | 1 | Rust 1 with shared sandbox development tools. |
 | [ubuntu-22.04](ubuntu-22.04/) | ubuntu | 22.04 | Ubuntu 22.04 sandbox with Bash, Git, curl, certificates and native build tools. |
 | [ubuntu-24.04](ubuntu-24.04/) | ubuntu | 24.04 | Ubuntu 24.04 sandbox with Bash, Git, curl, certificates and native build tools. |
