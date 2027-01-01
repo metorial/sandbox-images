@@ -6,9 +6,9 @@
   "runtime": "ubuntu",
   "runtimeVersion": "22.04",
   "platform": "linux/arm64",
-  "version": 13,
-  "image": "ghcr.io/metorial/sandbox-images/ubuntu-22.04@sha256:82d4f16a5269eb441c5251cea1f8ca3049ec7333137238c52e76444015730387",
-  "digest": "sha256:82d4f16a5269eb441c5251cea1f8ca3049ec7333137238c52e76444015730387",
+  "version": 14,
+  "image": "ghcr.io/metorial/sandbox-images/ubuntu-22.04@sha256:4349dbb63dcd71496bfb4d3edd72dad26bf29baa1c0ef3685f44d1a64c028b21",
+  "digest": "sha256:4349dbb63dcd71496bfb4d3edd72dad26bf29baa1c0ef3685f44d1a64c028b21",
   "smokeTest": [
     "bash",
     "--version"
